@@ -1,0 +1,958 @@
+
+
+
+<!doctype html>
+<html lang="en-GB" dir="ltr" class="no-js">
+<head>
+
+        <!-- Google Tag Manager -->
+        <script>
+            (function (w, d, s, l, i) {
+                w[l] = w[l] || []; w[l].push({
+                    'gtm.start':
+                    new Date().getTime(), event: 'gtm.js'
+                }); var f = d.getElementsByTagName(s)[0],
+                j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src =
+                'https://www.googletagmanager.com/gtm.js?id=' + i + dl + '&gtm_auth=-IQs3ZTaZJ7RoDRoqQzczA&gtm_preview=env-2&gtm_cookies_win=x'; f.parentNode.insertBefore(j, f);
+            })(window, document, 'script', 'dataLayer', 'GTM-NW9B5RH');</script>
+        <!-- End Google Tag Manager   -->
+
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="The Ethical Framework sets out the expected ethical standards for BACP members. ">
+
+    
+
+
+
+        <link rel="apple-touch-icon" sizes="180x180" href="/dst/images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" href="/dst/images/favicon/favicon-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="/dst/images/favicon/favicon-16x16.png" sizes="16x16">
+    <link rel="manifest" href="/dst/images/favicon/manifest.json">
+    <link rel="shortcut icon" href="/dst/images/favicon/favicon.ico">
+    <meta name="msapplication-config" content="/dst/images/favicon/browserconfig.xml">
+    <meta name="theme-color" content="#37246b">
+    <link href="/dst/css/stylesheet.css" rel="stylesheet">
+    <script>var h = document.querySelector('html'); h.classList.remove('no-js'); h.classList.add('js');</script>
+    <script>
+        var CONFIG = { ICON_SPRITE: '/dst/images/icons.svg' };
+        window.slimmage = {
+            verbose: false,
+            tryWebP: false,
+            maxWidth: 1600,
+            widthStep: 160,
+            jpegQuality: 90,
+            jpegRetinaQuality: 80,
+            webpTimeout: 0
+        };
+    </script>
+    <script src="/dst/js/preload.js"></script>
+
+    <title>BACP Ethical Framework for the Counselling Professions</title>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.0/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.11/jquery.validate.unobtrusive.min.js"></script>
+
+    
+</head>
+<body>
+
+        <!-- Google Tag Manager (noscript)  -->
+        <noscript>
+            <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NW9B5RH&gtm_auth=-IQs3ZTaZJ7RoDRoqQzczA&gtm_preview=env-2&gtm_cookies_win=x"
+                    height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+        <!-- End Google Tag Manager (noscript) -->
+
+
+
+    <a class="skiplink" href="#content">Skip to page content</a>
+    <a class="skiplink" href="#navigation">Skip to navigation</a>
+    <div class="wrapper">
+        
+    <aside class="cookie-notification" id="bacpCookieNotification">
+        <div class="cookie-notification__body">
+            
+        </div>
+        <button type="button" class="cookie-notification__close" aria-label="Close notification" aria-controls="bacpCookieNotification">
+            <svg focusable="false"><use xlink:href="#close"></use></svg>
+        </button>
+    </aside>
+
+        <div id="divLayoutHeader">
+            
+
+<header class="header" role="banner" id="top">
+    <div class="header__inner">
+        
+        <a href="/" aria-label="British Association for Counselling &amp; Psychotherapy">
+            <svg focusable="false" class="logo logo--reversed header__branding"><use xlink:href="#logo"></use></svg>
+            <span class="screenreader">British Association for Counselling &amp; Psychotherapy</span>
+        </a>
+        <div class="header__navigation">
+            <a class="button button--primary button--small header__nav-toggle" href="#navigation">
+                <svg focusable="false" class="header__nav-toggle-icon"><use xlink:href="#menu"></use></svg>
+                Menu
+            </a>
+<form action="/search/RedirectToSearch" class="search-simple header__search" method="post" role="search">                <div class="search-simple__section">
+                    <label class="screenreader" for="hsearchcat">Search category</label>
+                    <select class="search-simple__category" id="hsearchcat" name="type">
+                            <option value="Index">Articles &amp; guidance</option>
+                            <option value="Events">Events</option>
+                            <option value="Jobs">Jobs</option>
+                            <option value="Courses">Courses</option>
+                            <option value="Therapists">Therapists</option>
+                            <option value="Register">BACP register</option>
+                            <option value="TrainersAndSupervisors">Trainers &amp; supervisors</option>
+                    </select>
+                </div>
+                <div class="search-simple__section">
+                    <label class="screenreader" for="hsearchquery">Search query</label>
+                    <input name="query" class="search-simple__query" type="text" id="hsearchquery">
+                    <input type="hidden" name="geolocation" id="hsearchlocation" value="">
+                    <button class="search-simple__submit" type="submit">
+                        <svg focusable="false" class="search-simple__icon"><use xlink:href="#search"></use></svg>
+                        <span class="screenreader">Search the BACP website</span>
+                    </button>
+                </div>
+</form>                            <div class="cart-summary header__cart">
+                    
+
+    <svg class="cart-summary__icon" focusable="false">
+        <use xlink:href="#cart"></use>
+    </svg>
+    <a class="cart-summary__link" href="/cart">
+        <span class="screenreader">Cart total: </span>&pound;0.00 (0<span class="screenreader"> items</span>)
+    </a>
+
+                </div>
+                <div class="profile-summary header__member">
+                        <svg class="profile-summary__icon" focusable="false">
+                            <use xlink:href="#user"></use>
+                        </svg>
+                        <a href="/ssologin?ReturnUrl=%2fevents-and-resources%2fethics-hub%2fethical-framework-for-the-counselling-professions%2f" class="profile-summary__link">Log in</a>
+                </div>
+        </div>
+    </div>
+</header>
+
+            
+<nav class="navigation" role="navigation" id="navigation">
+    <div class="navigation__user-area">
+        <a href="#0" class="button button--primary button--small navigation__nav-toggle">
+            <svg focusable="false" class="navigation__nav-toggle-icon"><use xlink:href="#close"></use></svg>
+            Close
+        </a>
+        <div class="navigation__user-area-inner">
+                <div class="cart-summary navigation__cart">
+                    
+
+    <svg class="cart-summary__icon" focusable="false">
+        <use xlink:href="#cart"></use>
+    </svg>
+    <a class="cart-summary__link" href="/cart">
+        <span class="screenreader">Cart total: </span>&pound;0.00 (0<span class="screenreader"> items</span>)
+    </a>
+
+                </div>
+                <div class="profile-summary navigation__member">
+                        <svg class="profile-summary__icon" focusable="false">
+                            <use xlink:href="#user"></use>
+                        </svg>
+                        <a href="/ssologin?ReturnUrl=%2fevents-and-resources%2fethics-hub%2fethical-framework-for-the-counselling-professions%2f" class="profile-summary__link">Log in</a>
+                </div>
+        </div>
+    </div>
+
+    
+    
+
+
+
+
+<ul class="navigation__menu">
+    <li class="navigation__item navigation__item--has-children navigation__search">
+        <div class="navigation__header">
+            <button class="navigation__link" type="button" id="Navsearch">
+                Search BACP
+            </button>
+            <button type="button" class="navigation__icon" aria-label="Expand/collapse Search" tabindex="0" aria-haspopup="true" aria-owns="Navsearch-children" aria-controls="Navsearch-children" aria-expanded="false">
+                <svg focusable="false"><use xlink:href="#chevron-down"></use></svg>
+            </button>
+        </div>
+        <div class="navigation__list" id="Navsearch-children" aria-labelledby="Navsearch">
+
+<form action="/search/RedirectToSearch" class="search-simple navigation__search-form" method="post" role="search">                <div class="search-simple__section">
+                    <label class="screenreader" for="nsearchcat">Search category</label>
+                    <select class="search-simple__category" id="nsearchcat" name="type">
+                            <option value="Index">Articles &amp; guidance</option>
+                            <option value="Events">Events</option>
+                            <option value="Jobs">Jobs</option>
+                            <option value="Courses">Courses</option>
+                            <option value="Therapists">Therapists</option>
+                            <option value="Register">BACP register</option>
+                            <option value="TrainersAndSupervisors">Trainers &amp; supervisors</option>
+                    </select>
+                </div>
+                <div class="search-simple__section">
+                    <label class="screenreader" for="nsearchquery">Search query</label>
+                    <input class="search-simple__query" type="text" name="query" id="nsearchquery" placeholder="Search&hellip;">
+                    <input type="hidden" name="geolocation" id="nsearchlocation" value="">
+                    <button class="search-simple__submit" type="submit">
+                        <svg focusable="false" class="search-simple__icon"><use xlink:href="#search"></use></svg>
+                        <span class="screenreader">Search the BACP website</span>
+                    </button>
+                </div>
+</form>        </div>
+    </li>
+        <li class="navigation__item  navigation__item--has-children ">
+            <div class="navigation__header">
+                        <a class="navigation__link" href="/membership/home/" id="Membership">
+                            Membership
+                        </a>
+                                    <button type="button" class="navigation__icon" aria-label="Expand/collapse Membership" tabindex="0" aria-haspopup="true" aria-owns="Membership-children" aria-controls="Membership-children" aria-expanded="false">
+                        <svg focusable="false"><use xlink:href="#chevron-down"></use></svg>
+                    </button>
+            </div>
+
+                <ul class="navigation__list" role="group" id="Membership-children" aria-labelledby="Membership" aria-hidden="true">
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/membership/student-membership/">
+                                            Student membership
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/membership/individual-membership/">
+                                            Individual membership
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/membership/registered-membership/">
+                                            Registered membership
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/membership/accreditation/">
+                                            Accreditation
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/membership/directories/">
+                                            Join our therapist directory
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/membership/organisational-membership/">
+                                            Organisations
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/bacp-divisions/">
+                                            BACP divisions
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/membership/supervision/">
+                                            Supervision
+                                        </a>
+                        </li>
+                </ul>
+        </li>
+        <li class="navigation__item  navigation__item--has-children ">
+            <div class="navigation__header">
+                        <a class="navigation__link" href="/careers/counselling-and-therapy-as-a-career/" id="Careersandjobs">
+                            Careers and jobs
+                        </a>
+                                    <button type="button" class="navigation__icon" aria-label="Expand/collapse Careers and jobs" tabindex="0" aria-haspopup="true" aria-owns="Careersandjobs-children" aria-controls="Careersandjobs-children" aria-expanded="false">
+                        <svg focusable="false"><use xlink:href="#chevron-down"></use></svg>
+                    </button>
+            </div>
+
+                <ul class="navigation__list" role="group" id="Careersandjobs-children" aria-labelledby="Careersandjobs" aria-hidden="true">
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/careers/counselling-and-therapy-as-a-career/where-therapists-work-and-what-they-do/">
+                                            Where therapists work and what they do
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/careers/counselling-and-therapy-as-a-career/training-to-become-a-therapist/">
+                                            Training to be a therapist
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/careers/find-jobs-and-placements/">
+                                            Search for jobs and placements
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/careers/work-for-bacp/">
+                                            Work for BACP
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/careers/work-with-bacp/">
+                                            Work with BACP
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/advertise-to-bacp-members/jobs-board/">
+                                            Advertise a vacancy
+                                        </a>
+                        </li>
+                </ul>
+        </li>
+        <li class="navigation__item  navigation__item--has-children ">
+            <div class="navigation__header">
+                        <a class="navigation__link" href="/events-and-resources/home/" id="Eventsandresources">
+                            Events and resources
+                        </a>
+                                    <button type="button" class="navigation__icon" aria-label="Expand/collapse Events and resources" tabindex="0" aria-haspopup="true" aria-owns="Eventsandresources-children" aria-controls="Eventsandresources-children" aria-expanded="false">
+                        <svg focusable="false"><use xlink:href="#chevron-down"></use></svg>
+                    </button>
+            </div>
+
+                <ul class="navigation__list" role="group" id="Eventsandresources-children" aria-labelledby="Eventsandresources" aria-hidden="true">
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/events-and-resources/bacp-events/">
+                                            BACP events
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/events-and-resources/ethics-hub/">
+                                            Ethics hub
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/events-and-resources/competences-and-curricula/">
+                                            Competences and curricula
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/cpd-learning/cpd-hub/">
+                                            CPD hub
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/cpd-learning/cpd-hubplus/">
+                                            CPD hub+
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/events-and-resources/bacp-podcasts/">
+                                            BACP podcasts
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/events-and-resources/bacp-events/communities-of-practice/">
+                                            Communities of Practice
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/bacp-journals/">
+                                            Journals
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/news/news-from-bacp/">
+                                            News and blogs
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/events-and-resources/research/">
+                                            Research resources
+                                        </a>
+                        </li>
+                </ul>
+        </li>
+        <li class="navigation__item  navigation__item--has-children ">
+            <div class="navigation__header">
+                        <a class="navigation__link" href="/about-us/home/" id="Aboutus">
+                            About us
+                        </a>
+                                    <button type="button" class="navigation__icon" aria-label="Expand/collapse About us" tabindex="0" aria-haspopup="true" aria-owns="Aboutus-children" aria-controls="Aboutus-children" aria-expanded="false">
+                        <svg focusable="false"><use xlink:href="#chevron-down"></use></svg>
+                    </button>
+            </div>
+
+                <ul class="navigation__list" role="group" id="Aboutus-children" aria-labelledby="Aboutus" aria-hidden="true">
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/about-bacp/">
+                                            About BACP
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/advancing-the-profession/">
+                                            Advancing the profession
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/protecting-the-public/">
+                                            Protecting the public
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/edi/">
+                                            EDI
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/press-office/">
+                                            Press office
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/advertise-to-bacp-members/">
+                                            Advertise to BACP members
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-us/contact-us/">
+                                            Contact us and FAQs
+                                        </a>
+                        </li>
+                </ul>
+        </li>
+        <li class="navigation__item  navigation__item--has-children ">
+            <div class="navigation__header">
+                        <a class="navigation__link" href="/about-therapy/we-can-help/" id="Abouttherapy">
+                            About therapy
+                        </a>
+                                    <button type="button" class="navigation__icon" aria-label="Expand/collapse About therapy" tabindex="0" aria-haspopup="true" aria-owns="Abouttherapy-children" aria-controls="Abouttherapy-children" aria-expanded="false">
+                        <svg focusable="false"><use xlink:href="#chevron-down"></use></svg>
+                    </button>
+            </div>
+
+                <ul class="navigation__list" role="group" id="Abouttherapy-children" aria-labelledby="Abouttherapy" aria-hidden="true">
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/what-is-counselling/">
+                                            What is counselling?
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/how-to-get-therapy/">
+                                            How to get therapy
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/what-therapy-can-help-with/">
+                                            What therapy can help with
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/types-of-therapy/">
+                                            Types of therapy
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/using-our-therapist-directory/">
+                                            Therapist Directory
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/support-in-a-mental-health-crisis/">
+                                            Support in a mental health crisis
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/get-help-for-someone-else/">
+                                            Get help for someone else
+                                        </a>
+                        </li>
+                        <li class="navigation__item">
+                                        <a class="navigation__link" href="/about-therapy/get-help-with-counselling-concerns-service/">
+                                            Get help with counselling concerns
+                                        </a>
+                        </li>
+                </ul>
+        </li>
+</ul>
+
+</nav>
+        </div>
+        <main class="main" id="content" role="main">
+            
+
+
+
+<article class="template-article">
+<nav class="breadcrumbs" role="navigation">
+    <p class="breadcrumbs__label" id="breadcrumblabel">You are here:</p>
+    <ol class="breadcrumbs__list" aria-labelledby="breadcrumblabel">
+                    <li class="breadcrumbs__item"><a aria-level="3" href="/events-and-resources/ethics-hub/">Ethics hub</a></li>
+
+        <li class="breadcrumbs__item breadcrumbs__item--current"><span aria-level="4">Ethical Framework for the Counselling Professions</span></li>
+    </ol>
+</nav>
+
+    
+
+
+
+<header class="banner ">
+        <div class="media media--homepage banner__media">
+            <img alt="" data-slimmage="true" src="/media/26483/bacp-ethical-framework-2026-hero.jpg?anchor=center&amp;mode=crop&amp;width=1600&amp;heightratio=0&amp;format=jpg&amp;quality=90&amp;slimmage=true&amp;rnd=134298817490000000" />
+        </div>
+    <div class="banner__inner">
+        <div class="banner__body">
+
+                            <h1 class="banner__title">
+                    Ethical Framework for the Counselling Professions
+                        <br>
+                        <span class="banner__subtitle">Formally adopted 3 November 2026</span>
+                </h1>
+                            <div class="banner__byline">
+
+                                    </div>
+                            <div class="content banner__content">
+                    <p><span>Follow the link in each section for additional information, FAQs and resources.</span></p>
+                </div>
+                                </div>
+        <div class="banner__cards">
+
+
+    <div class="grid-umb">
+    <div class="grid-umb__row grid-umb__row--cards" >
+            <div class="grid-umb__col-12" >
+                        <div class="grid-umb__component">
+                            
+    
+
+
+
+
+                        </div>
+            </div>
+    </div>
+    </div>
+        </div>
+    </div>
+</header>
+
+    <div class="template-article__body">
+        
+    <div class="grid-umb">
+    <div class="grid-umb__row grid-umb__row--two-column" >
+            <div class="grid-umb__col-6" >
+                        <div class="grid-umb__component">
+                            
+    <div class="content content--post">
+    <p class="content__intro content__intro--x1">The <em>Ethical Framework</em> sets out the expected ethical standards for BACP members. All members and registrants of BACP are committed to abide by the <em>Ethical Framework</em>, which is made up of three sections:</p>
+<ul>
+<li>Section A: Working ethically within relationships</li>
+<li>Section B: Ethical principles</li>
+<li>Section C: Core responsibilities</li>
+</ul>
+<p>Members recognise that our registration with BACP may be at risk if we fail to fulfil the commitments set out in this framework. We've committed to use these three sections to inform decisions, explain the reasons behind our ethical decisions and work in practice in our professional role.</p>
+<p>The <em>Ethical Framework</em> commits members to working collaboratively, where possible and appropriate, with the people using our professional services and accounting for our ethical decision-making by providing reasons for decisions made.</p>
+<h2>Who should use the <em>Ethical Framework</em>?</h2>
+<p style="padding-left: 40px;">1. The framework is intended to be used by all members of BACP as the basis of all their professional work and relationships within the counselling professions, including work with clients and service users, supervisory work, training and research. Members must uphold the good reputation of the profession in all their actions and relationships, so members are also committed to these same principles, responsibilities and ethical relationships as set out in the <em>Ethical Framework</em> in their relationships with colleagues, other professionals, BACP and the public. The framework should be used by practitioners (counsellors, psychotherapists and coaches at all membership levels) working directly with clients; by supervisors, trainers, organisational members, courses and services who are accredited by BACP or provide BACP approved qualifications, or by members using counselling skills in their work<br /><br />2. The <em>Ethical Framework</em> will be used by BACP Professional Conduct panels as a reference point concerning the standards expected of members, to inform decision-making when considering complaints against a member</p>
+<h2>Using the <em>Ethical Framework</em> </h2>
+<p>There are three main sections of the <em>Ethical Framework, </em>all of which need to be considered and used to inform your decisions. These are:</p>
+<p style="padding-left: 40px;"><span data-contrast="auto">1. Working ethically within relationships: t</span><span data-contrast="auto">his section gives some context for the </span><em>Ethical Framework </em><span data-contrast="auto">and explains what's meant by working ethically within relationships. It gives guidance on how to develop a rationale for ethical decision-making and needs to be used alongside the </span><span data-contrast="auto">Ethical principles </span><span data-contrast="auto">and </span><span data-contrast="auto">Core responsibilities</span><span data-contrast="auto"> to inform ethical reasoning and decision-making<br /><br />2. </span><span data-contrast="auto">Ethical principles:</span><span data-contrast="auto"> these principles underpin all sections of the </span><em>Ethical Framework<br /></em><span data-contrast="auto"><br />3. </span><span data-contrast="auto">Core responsibilities: </span><span data-contrast="auto">these responsibilities refer to the fundamental principles of good practice that form the foundation of a safe, trustworthy, and respectful professional service<br /></span><span data-contrast="auto"></span></p>
+<p>Within this <em>Ethical Framework</em>, the emphasis is on:</p>
+<ul>
+<li>working ethically within relationships</li>
+<li>ethical decision-making and</li>
+<li>being able to give ethical reasoning for any decisions we've made</li>
+</ul>
+<p>The <em>Ethical Framework</em> is supported by Ethics in practice and Ethics essentials resources and other supplementary resources, which give more information to support members with their ethical decision-making, ethical reasoning and ethical practice.</p>
+<p>Read all sections of the <em>Ethical Framework</em> below:</p>
+</div>
+
+                        </div>
+            </div>
+            <div class="grid-umb__col-6" >
+                        <div class="grid-umb__component">
+                            
+    
+
+    <aside class="card card-wysiwyg">
+        <header class="card__header">
+            <h4 class="card__title">Downloads and other formats</h4>
+        </header>
+        <div class="card__body">
+            <div class="content content--post">
+                <p>1. <a href="/media/26719/bacp-ethical-framework-for-the-counselling-professions-2026.docx" title="BACP-ethical-framework-for-the-counselling-professions-2026 (1)" data-udi="umb://media/b7987cbabb3c41a3ad15a5a6cb62625b"><em>Ethical Framework for the Counselling Professions</em> 2026 (docx 49KB)</a></p>
+<p>2. <a href="/media/26718/bacp-ethical-framework-for-the-counselling-professions-2026.pdf" title="BACP-ethical-framework-for-the-counselling-professions-2026" data-udi="umb://media/3f0a8cd4456843ce8b6886738a929f1c"><em>Ethical Framework for the Counselling Professions</em> 2026 (PDF 649KB)</a></p>
+<p>3. <a href="/media/26715/bacp-ethical-framework-2026-introduction-and-section-a-working-ethically-within-relationships.mp3" title="BACP-ethical-framework-2026-introduction-and-section-a-working-ethically-within-relationships" data-udi="umb://media/6e79e679d98a4f2ca3a3dd65c59d4909"><em>Ethical Framework for the Counselling Professions</em> 2026 Introduction and Section A: Working ethically within relationships (audio 12:36)</a></p>
+<p>4. <a href="/media/26716/bacp-ethical-framework-2026-section-b-ethical-principles.mp3" title="BACP-ethical-framework-2026-section-b-ethical-principles" data-udi="umb://media/09353eb253ef452f9a32ad4e76da079e"><em>Ethical Framework for the Counselling Professions</em> 2026 Section B: Ethical Principles (audio 2:36)</a></p>
+<p>5. <a href="/media/26717/bacp-ethical-framework-2026-section-c-core-responsibilities.mp3" title="BACP-ethical-framework-2026-section-c-core-responsibilities" data-udi="umb://media/b16aa9a4dfac4efaafe95bda4e9c5b13"><em>Ethical Framework for the Counselling Professions</em> 2026 Section C: Core Responsibilities (audio 12:37)</a></p>
+<p>6. <a href="/media/26905/bacp-ethical-framework-2026-cymraeg.docx" title="BACP-ethical-framework-2026-CYMRAEG" data-udi="umb://media/5ab714d0ae224f29b66726b6bece193d"><em>Ethical Framework for the Counselling Professions</em> 2026 CYMRAEG (docx 98KB)</a><br />In producing this Welsh language version of the BACP <em>Ethical Framework</em> 2026 we'd like to acknowledge the support and contribution of Mr Rhodri Evans and Angharad Wiltshire of Ysgol Gyfun Gwyr, Swansea.</p>
+<p>7. <a href="/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/ethical-framework-2026-bsl/" title="Ethical Framework 2026 BSL" data-udi="umb://document/0e4c8d40aacd4d3d96776f6d4ef3c364">Ethical Framework for the Counselling Professions 2026 presented in British Sign Language (BSL)</a></p>
+<p>8. <a href="/media/26721/bacp-ethical-framework-for-the-counselling-professions-2026-glossary-of-terms.docx" title="BACP-ethical-framework-for-the-counselling-professions-2026-glossary-of-terms (1)" data-udi="umb://media/f951321ae5d5410b9d14f1c3edce2083"><em>Ethical Framework for the Counselling Professions</em> 2026 Glossary (docx 39KB)</a></p>
+<p>9. <a href="/media/26720/bacp-ethical-framework-for-the-counselling-professions-2026-glossary-of-terms.pdf" title="BACP-ethical-framework-for-the-counselling-professions-2026-glossary-of-terms" data-udi="umb://media/69fa147beacc4bdc8203a8649bf4efb7"><em>Ethical Framework for the Counselling Professions</em> 2026 Glossary (PDF 372KB)</a></p>
+<p>10. <a href="/media/27487/bacp-ethical-framework-2026-faqs.docx" title="bacp-ethical-framework-2026-faqs" data-udi="umb://media/c0192cd0fffb4e8facf6ecb2219ea707"><em>Ethical Framework for the Counselling Professions</em> 2026 FAQs (docx 137KB)</a></p>
+<p>11. <a href="/media/27453/bacp-ethical-framework-sentiment-survey.docx" title="bacp-ethical-framework-sentiment-survey" data-udi="umb://media/9d24a5641e614590b9be944c8c0a14b7"><em>Ethical Framework for the Counselling Professions</em> 2026 sentiment survey (docx 24KB)</a><br /><br />We'd like to hear from you, t<span class="TextRun SCXW151647078 BCX8" data-contrast="auto"><span class="NormalTextRun SCXW151647078 BCX8">o help us </span><span class="NormalTextRun SCXW151647078 BCX8">understand </span><span class="NormalTextRun SCXW151647078 BCX8">how confident you feel </span><span class="NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW151647078 BCX8">embedding</span><span class="NormalTextRun SCXW151647078 BCX8"> the n</span><span class="NormalTextRun SCXW151647078 BCX8">ew framework into your practice,</span><span class="NormalTextRun SCXW151647078 BCX8"> </span></span><a rel="noreferrer noopener" href="https://response.questback.com/bacp/ethical_framework_2026_brief_feedback" target="_blank" class="Hyperlink SCXW151647078 BCX8"><span class="TextRun Underlined SCXW151647078 BCX8" data-contrast="none"><span class="NormalTextRun SCXW151647078 BCX8" data-ccp-charstyle="Hyperlink">please take our survey</span></span></a><span class="TextRun SCXW151647078 BCX8" data-contrast="auto"><span class="NormalTextRun SCXW151647078 BCX8">.</span><span class="NormalTextRun SCXW151647078 BCX8"> It should take </span><span class="NormalTextRun SCXW151647078 BCX8">one</span><span class="NormalTextRun SCXW151647078 BCX8"> minute to complete</span><span class="NormalTextRun SCXW151647078 BCX8">,</span><span class="NormalTextRun SCXW151647078 BCX8"> and your responses are anonymous. </span><span class="NormalTextRun SCXW151647078 BCX8">Thanks for </span><span class="NormalTextRun SCXW151647078 BCX8">sharing</span><span class="NormalTextRun SCXW151647078 BCX8"> your feedback</span><span class="NormalTextRun SCXW151647078 BCX8">. </span></span><span class="TextRun SCXW151647078 BCX8" data-contrast="auto"><span class="NormalTextRun SCXW151647078 BCX8">We</span><span class="NormalTextRun SCXW151647078 BCX8">’</span><span class="NormalTextRun SCXW151647078 BCX8">ll</span><span class="NormalTextRun SCXW151647078 BCX8"> analyse </span><span class="NormalTextRun SCXW151647078 BCX8">responses </span><span class="NormalTextRun SCXW151647078 BCX8">between now and June 2028.</span><span class="NormalTextRun SCXW151647078 BCX8"> </span></span><span class="EOP Selected SCXW151647078 BCX8" data-ccp-props="{}"> </span></p>
+            </div>
+        </div>
+    </aside>
+
+
+                        </div>
+            </div>
+    </div>
+    <div class="grid-umb__row grid-umb__row--reading" >
+            <div class="grid-umb__col-12" >
+                        <div class="grid-umb__component">
+                            
+    
+
+<section class="section">
+    <header class="section__header">
+        <h2 class="section__title"></h2>
+    </header>
+    <div class="grid grid--3col">
+                    <article class="signpost signpost--large">
+                        <a class="signpost__link" href="/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/working-ethically-within-relationships/">
+                            <div class="media media--large signpost__media">
+                                    <img alt="" src="/media/26482/bacp-ethical-framework-2026-card.jpg">
+
+
+
+                                                            </div>
+                            <div class="signpost__body">
+                                <h3 class="signpost__title">Section A: Working ethically within relationships</h3>
+                                <p>Ethical Framework for the Counselling Professions 2026.</p>
+                                            <time class="signpost__date" datetime="2026-11-03T00:00:00">3 November 2026</time>
+
+
+                            </div>
+                        </a>
+                    </article>
+                    <article class="signpost signpost--large">
+                        <a class="signpost__link" href="/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/ethical-principles/">
+                            <div class="media media--large signpost__media">
+                                    <img alt="" src="/media/26482/bacp-ethical-framework-2026-card.jpg">
+
+
+
+                                                            </div>
+                            <div class="signpost__body">
+                                <h3 class="signpost__title">Section B: Ethical principles </h3>
+                                <p>Ethical Framework for the Counselling Professions 2026.</p>
+                                            <time class="signpost__date" datetime="2026-11-03T00:00:00">3 November 2026</time>
+
+
+                            </div>
+                        </a>
+                    </article>
+                    <article class="signpost signpost--large">
+                        <a class="signpost__link" href="/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/core-responsibilites/">
+                            <div class="media media--large signpost__media">
+                                    <img alt="" src="/media/26482/bacp-ethical-framework-2026-card.jpg">
+
+
+
+                                                            </div>
+                            <div class="signpost__body">
+                                <h3 class="signpost__title">Section C: Core responsibilities  </h3>
+                                <p>Ethical Framework for the Counselling Professions 2026.</p>
+                                            <time class="signpost__date" datetime="2026-11-03T00:00:00">3 November 2026</time>
+
+
+                            </div>
+                        </a>
+                    </article>
+    </div>
+</section>
+
+                        </div>
+            </div>
+    </div>
+    <div class="grid-umb__row grid-umb__row--reading" >
+            <div class="grid-umb__col-12" >
+                        <div class="grid-umb__component">
+                            
+    <div class="content content--post">
+    <h2><em>Ethical framework</em> resources </h2>
+</div>
+
+                        </div>
+            </div>
+    </div>
+    <div class="grid-umb__row grid-umb__row--two-column" >
+            <div class="grid-umb__col-6" >
+                        <div class="grid-umb__component">
+                            
+    <div class="content content--post">
+    <p><span class="TextRun SCXW213242848 BCX8" data-contrast="auto"><span class="NormalTextRun SCXW213242848 BCX8">These </span><span class="NormalTextRun SCXW213242848 BCX8">new </span><span class="NormalTextRun SCXW213242848 BCX8">resources</span><span class="NormalTextRun SCXW213242848 BCX8"> </span><span class="NormalTextRun SCXW213242848 BCX8">are based</span><span class="NormalTextRun SCXW213242848 BCX8"> on current research and evidence and reviewed by member-led focus groups and experts in the field.</span><span class="NormalTextRun SCXW213242848 BCX8"> </span><span class="NormalTextRun SCXW213242848 BCX8">They </span><span class="NormalTextRun SCXW213242848 BCX8">provide</span><span class="NormalTextRun SCXW213242848 BCX8"> </span><span class="NormalTextRun SCXW213242848 BCX8">practical </span><span class="NormalTextRun SCXW213242848 BCX8">guidance </span><span class="NormalTextRun SCXW213242848 BCX8">to </span><span class="NormalTextRun SCXW213242848 BCX8">support </span><span class="NormalTextRun SCXW213242848 BCX8">you in</span><span class="NormalTextRun SCXW213242848 BCX8"> </span><span class="NormalTextRun SCXW213242848 BCX8">implementing the </span></span><em><span class="TextRun SCXW213242848 BCX8" data-contrast="auto"><span class="NormalTextRun SCXW213242848 BCX8">Ethical Framework</span></span></em><span class="TextRun SCXW213242848 BCX8" data-contrast="auto"><span class="NormalTextRun SCXW213242848 BCX8">.</span></span></p>
+</div>
+
+                        </div>
+            </div>
+            <div class="grid-umb__col-6" >
+            </div>
+    </div>
+    <div class="grid-umb__row grid-umb__row--reading" >
+            <div class="grid-umb__col-12" >
+                        <div class="grid-umb__component">
+                            
+    
+
+<section class="section">
+    <header class="section__header">
+        <h2 class="section__title"></h2>
+    </header>
+    <div class="grid grid--3col">
+                    <article class="signpost signpost--large">
+                        <a class="signpost__link" href="/events-and-resources/ethics-hub/ethics-essentials/">
+                            <div class="media media--large signpost__media">
+                                    <img alt="" src="/media/27060/bacp-ethics-essentials-card.jpg">
+
+
+
+                                                            </div>
+                            <div class="signpost__body">
+                                <h3 class="signpost__title">Ethics essentials</h3>
+                                <p>Ethics essentials are short supportive resources in a range of formats that are intended to help you implement the Ethical Framework for the Counselling Professions 2026 into your practice.</p>
+                                            <time class="signpost__date" datetime="2026-11-03T00:00:00">3 November 2026</time>
+
+
+                            </div>
+                        </a>
+                    </article>
+                    <article class="signpost signpost--large">
+                        <a class="signpost__link" href="/events-and-resources/ethics-hub/ethics-in-practice/">
+                            <div class="media media--large signpost__media">
+                                    <img alt="" src="/media/27054/bacp-ethics-in-practice-card.jpg">
+
+
+
+                                                            </div>
+                            <div class="signpost__body">
+                                <h3 class="signpost__title">Ethics in practice</h3>
+                                <p>Ethics in Practice (EiPs) resources are produced to help you implement the Ethical Framework for the Counselling Professions 2026 into your practice.</p>
+                                            <time class="signpost__date" datetime="2026-11-03T00:00:00">3 November 2026</time>
+
+
+                            </div>
+                        </a>
+                    </article>
+                    <article class="signpost signpost--large">
+                        <a class="signpost__link" href="/events-and-resources/ethics-hub/legal-resources/">
+                            <div class="media media--large signpost__media">
+                                    <img alt="" src="/media/27043/bacp-legal-resources-card.jpg">
+
+
+
+                                                            </div>
+                            <div class="signpost__body">
+                                <h3 class="signpost__title">Legal resources</h3>
+                                <p>Legal Resources (LRs) are produced to help you implement the Ethical Framework for the Counselling Professions 2026 into your practice.</p>
+                                            <time class="signpost__date" datetime="2026-11-03T00:00:00">3 November 2026</time>
+
+
+                            </div>
+                        </a>
+                    </article>
+    </div>
+</section>
+
+                        </div>
+            </div>
+    </div>
+    <div class="grid-umb__row grid-umb__row--reading" >
+            <div class="grid-umb__col-12" >
+                        <div class="grid-umb__component">
+                            
+    <div class="content content--post">
+    <h2><em>Ethical Framework for the Counselling Professions</em> 2018 - for accreditation only</h2>
+</div>
+
+                        </div>
+            </div>
+    </div>
+    <div class="grid-umb__row grid-umb__row--two-column" >
+            <div class="grid-umb__col-6" >
+                        <div class="grid-umb__component">
+                            
+    <div class="content content--post">
+    <p>All members from Tuesday 3 November 2026 must work to the <em>Ethical Framework</em> 2026. However, if you’re currently working on your accreditation application, you can still use the <em>Ethical Framework</em> 2018. If you’re submitting an accreditation application, please refer to the guidance below:</p>
+<h3>Applications submitted before May 2027</h3>
+<p>If you submit your application before 4 May 2027, you can reference the 2018 <em>Ethical Framework</em> throughout your application. If you prefer, you may also choose to reference the new <em>Ethical Framework</em> 2026, but you should use one framework consistently.</p>
+<h3>Applications submitted from May 2027 onwards</h3>
+<p>If you submit your application on or after 4 May 2027, you must reference the new <em>Ethical Framework</em> 2026. This applies to all parts of your application, including case material, regardless of when the work took place.</p>
+<p>For more information or support, please visit our <a href="/membership/accreditation/" title="Accreditation" data-udi="umb://document/2791ed7001564aa6a3917297a366defd">accreditation pages</a> or contact <a href="mailto:accreditation@bacp.co.uk">accreditation@bacp.co.uk</a></p>
+</div>
+
+                        </div>
+            </div>
+            <div class="grid-umb__col-6" >
+                        <div class="grid-umb__component">
+                            
+    
+
+    <aside class="card card-wysiwyg">
+        <header class="card__header">
+            <h4 class="card__title">Download the Ethical Framework 2018 documents</h4>
+        </header>
+        <div class="card__body">
+            <div class="content content--post">
+                <p><a href="/media/3103/bacp-ethical-framework-for-the-counselling-professions-2018.pdf" title="BACP-Ethical-Framework-for-the-Counselling-Professions-2018.pdf"><em>Ethical Framework</em> for the Counselling Professions 2018 (pdf 0.2MB)</a> </p>
+<p><a href="/media/19248/bacp-ethical-framework-for-the-counselling-professions-2018.doc" title="bacp-ethical-framework-for-the-counselling-professions-2018" data-udi="umb://media/a31025fa13c54dcdb12f246887771def"><em>Ethical Framework</em> for the Counselling Professions 2018 (Word 0.2MB)</a></p>
+<p><a data-id="55576" href="/media/4282/bacp-ethical-framework-2018-welsh.docx" title="BACP-Ethical-Framework-2018-Welsh.docx">Fframwaith Moesegol hwn ar gyfer y Proffesiynau Cynghori (docx 53KB)</a></p>
+<p><a data-id="48850" href="/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/ethical-framework-bsl/" title="Ethical Framework BSL"><em>Ethical Framework</em> presented in British Sign Language (BSL)</a></p>
+<p><a data-id="55286" href="/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/ethical-framework-audio-files/" title="Ethical Framework audio files"><em>Ethical Framework</em> presented in audio (mp3)</a></p>
+<p><a href="/media/18199/bacp-ethical-framework-resources-consultation-accessible-version-june-2023.docx" title="BACP Ethical Framework resources consultation accessible version June 2023" data-udi="umb://media/6d14a51f869f475282d0b6dd8b09facf">BACP <em>Ethical Framework</em> resources consultation accessible version June 2023 (108KB)</a><br /><br /><a href="/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/glossary/" title="Glossary" data-udi="umb://document/2baa4b2d118b44e8b59eb9b321140740"><em>Ethical Framework for the Counselling Professions</em> 2018 Glossary</a></p>
+            </div>
+        </div>
+    </aside>
+
+
+                        </div>
+            </div>
+    </div>
+    <div class="grid-umb__row grid-umb__row--reading" >
+            <div class="grid-umb__col-12" >
+                        <div class="grid-umb__component">
+                            
+    <button class="button js-only" type="button" onclick="window.print();">
+    <svg focusable="false" class="button__icon"><use xlink:href="#print"></use></svg>
+    Print this page
+</button>
+
+                        </div>
+            </div>
+    </div>
+    </div>
+
+    </div>
+
+    
+
+</article>
+
+
+
+        </main>
+        <div id="divLayoutFooter">
+            
+
+<footer class="footer" role="contentinfo" id="bottom">
+    
+
+<div class="footer__inner">
+    <ul class="footer-navigation footer__navigation">
+            <li class="footer-navigation__item">
+                <a class="footer-navigation__link" href="/membership/home/">Membership</a>
+            </li>
+            <li class="footer-navigation__item">
+                <a class="footer-navigation__link" href="https://www.bacp.co.uk/careers/counselling-and-therapy-as-a-career/">Careers and jobs</a>
+            </li>
+            <li class="footer-navigation__item">
+                <a class="footer-navigation__link" href="/events-and-resources/home/">Events and resources</a>
+            </li>
+            <li class="footer-navigation__item">
+                <a class="footer-navigation__link" href="/about-us/home/">About us</a>
+            </li>
+            <li class="footer-navigation__item">
+                <a class="footer-navigation__link" href="/about-therapy/we-can-help/">About therapy</a>
+            </li>
+    </ul>
+        <ul class="footer-legal footer__legal">
+                <li class="footer-legal__item">
+                    <a class="footer-legal__link" href="/terms-and-conditions/">Terms &amp; conditions</a>
+                </li>
+             <!-- Accessibility not found! -->                             <li class="footer-legal__item">
+                    <a class="footer-legal__link" href="/notices/accessibility/">Accessibility</a>
+                </li>
+                            <li class="footer-legal__item">
+                    <a class="footer-legal__link" href="/notices/cookies/">Cookies</a>
+                </li>
+                            <li class="footer-legal__item">
+                    <a class="footer-legal__link" href="/about-us/contact-us/">Contact us</a>
+                </li>
+        </ul>
+    <div class="footer__secondary">
+        <div class="footer__boilerplate">
+            <small>
+                <strong>&copy; Copyright 2026 BACP. All rights reserved.</strong><br>BACP is a company limited by guarantee registered in England and Wales (company number 02175320)<br />Registered address: BACP House, 15 St John’s Business Park, Lutterworth, Leicestershire LE17 4HB<br />BACP also incorporates BACP Enterprises Ltd (company number 01064190)<br />BACP is a registered charity (number 298361)<br />BACP and the BACP logo are registered trade marks of BACP
+            </small>
+            <img class="footer__boilerplate-image" alt="Professional Standards Authority Accredited Register" src="/dst/images/psa-logo-bacp.png">
+            <img class="footer__boilerplate-image" alt="Cyber Essentials Plus" src="/dst/images/cyber-essentials-resized.png">
+            <img class="footer__boilerplate-image" alt="Disability Confident Committed" src="/dst/images/disability-confident-resized.png">
+        </div>
+        <svg class="logo logo--reversed footer__logo"><use xlink:href="#logo"></use></svg>
+    </div>
+</div>
+</footer>
+<footer class="footer-print printonly">
+    <img src="https://chart.googleapis.com/chart?cht=qr&chs=150x150&chl=https://www.bacp.co.uk/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/&choe=UTF-8" alt="QR code" />
+    <div>
+        <p>This page was printed from <strong>https://www.bacp.co.uk/events-and-resources/ethics-hub/ethical-framework-for-the-counselling-professions/</strong></p>
+        <p>
+            &copy; Copyright 2026 BACP. All rights reserved.<br />BACP is a company limited by guarantee registered in England and Wales (company number 02175320)<br />Registered address: BACP House, 15 St John’s Business Park, Lutterworth, Leicestershire LE17 4HB<br />BACP also incorporates BACP Enterprises Ltd (company number 01064190)<br />BACP is a registered charity (number 298361)<br />BACP and the BACP logo are registered trade marks of BACP
+        </p>
+    </div>
+</footer>
+
+<script type="text/javascript">
+    window._mfq = window._mfq || [];
+    (function () {
+        var mf = document.createElement("script");
+        mf.type = "text/javascript"; mf.defer = true;
+        mf.src = "//cdn.mouseflow.com/projects/767e4b4f-cf9a-4130-9915-3fedf8a86fc7.js";
+        document.getElementsByTagName("head")[0].appendChild(mf);
+    })();
+</script>
+        </div>
+    </div>
+    <a class="skiplink" href="#top">Skip to top of page</a>
+    <script src="/dst/js/vendor.js"></script>
+    <script src="/dst/js/scripts.js?v=2"></script>
+    <script src="https://use.typekit.net/lxu7vmm.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.5/js/select2.min.js"></script>
+    <script>try { Typekit.load({ async: true }); } catch (e) { }</script>
+    
+    <script>
+        $(document).ready(function () {
+            $("a").click(function (event) {
+                var url = $(this).attr("href");
+                if (url != null) {
+                    if (url.indexOf("onlinelibrary.wiley.com")!=-1) {
+                        event.preventDefault();
+                        if ('False'=='True') {
+                            // Member has access to Wiley library article
+                            window.location.href = encodeURI('/account/WileyArticle?targetURL=' + url);
+                        } else {
+                            window.location.href = url;
+                        }
+                    }
+                    if (url.indexOf("agylia") != -1 || url.indexOf("learningcentre.bacp.co.uk") != -1 || url.indexOf("learningcentre-communities.bacp.co.uk") != -1 ||
+                        url.indexOf("civica") != -1 || url.indexOf("cpdhub.bacp.co.uk") != -1 || url.indexOf("cpdhub-communities.bacp.co.uk") != -1) {
+                        event.preventDefault();
+                        var newUrl = url.replace("#", "%23"); // Replace # character with its percent-encoding value
+                        window.location.href = encodeURI('/members/CPDhubCivicaDeepLinkRedirect?targetURL=' + newUrl);
+                    }
+                }
+            });
+
+            if ('False' == 'True') {
+                setTimeout(function () { openSurvey(window, document, "script", "smcx-sdk"); }, 60000);
+            }
+
+                new App.UI.ArticleNavigation($('.template-article__body'));
+        });
+
+        // Survey Monkey script - do not change it
+        function openSurvey(t, e, s, o) { var n, a, c; t.SMCX = t.SMCX || [], e.getElementById(o) || (n = e.getElementsByTagName(s), a = n[n.length - 1], c = e.createElement(s), c.type = "text/javascript", c.async = !0, c.id = o, c.src = "https://widget.surveymonkey.com/collect/website/js/tRaiETqnLgj758hTBazgdzZmokCdyIuniVMR6hqA6sRIVbWzgcYnn45cJ1PMn15l.js", a.parentNode.insertBefore(c, a)) }
+    </script>
+
+
+
+    <script>
+
+        $(document).ready(function () {
+            App.Helpers.AjaxVerificationToken = 'R4o96w-bolReC-lgbwInABQh4GJSnnM8VYy9brsiSn2HgTF35IvQfTGMXUlCM6L_XJwiG2MYF_TSfzQxcvmPAPnmh_3mWcUiHdqA00VA9Wo1:iza0v7iaGtX9Dj6pLHVAd5nZvVN_1j8UAMvjA1w7B_dHXxYWfc4HzeOjmqZ9vWcHaqFr0YlHsgbAKTYhL6Wy8hJnttnysPBppsCB5RmdjNc1';
+
+        })
+
+    </script>
+
+    
+
+</body>
+</html>
