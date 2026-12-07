@@ -1,5 +1,7 @@
-# Local website copy
+# Green Shoots Therapy
 
-This is a static snapshot downloaded from https://www.greenshootstherapy.com/.
+This is a standalone static website. It has no build step, external scripts, fonts, or stylesheets; the pages use the local `styles.css` file and images in `images/`.
 
-Open `index.html` in a browser, or run `python -m http.server 8000` from this directory and visit http://localhost:8000/. The snapshot includes the pages listed in the published sitemap and static assets that were reachable during download. Forms, booking, embedded services, and other server-side or script-driven behavior may still require the live website.
+To preview it locally, run `python -m http.server 8000` from this directory and open <http://localhost:8000/>. It can also be hosted as a static site on GitHub Pages.
+
+Contact links open the visitor's email or phone app. The BACP profile links open the external professional profile. There is no server-side contact form or booking system.
