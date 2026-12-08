@@ -1,0 +1,24 @@
+.header .header-title-logo a,
+.header .header-title-logo img {
+  max-height: 150px;
+}
+
+.header .header-announcement-bar-wrapper {
+  padding-top: 3.3vw;
+  padding-bottom: 3.3vw;
+}
+
+body.tweak-transparent-header #header {
+  background: var(--siteBackgroundColor) !important;
+}
+
+@media screen and (max-width: 767px) {
+  .header .header-announcement-bar-wrapper {
+    padding: 2.1vw 6vw;
+  }
+
+  .header .header-title-logo a,
+  .header .header-title-logo img {
+    max-height: 105.75px;
+  }
+}
