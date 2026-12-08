@@ -1,6 +1,6 @@
 # Green Shoots Therapy
 
-This is a static website prepared for GitHub Pages. Site pages and their images, fonts, styles, and scripts are served from this repository.
+This is a static website prepared for GitHub Pages. Site pages and their images, fonts, styles, and scripts are served from this repository. Local assets are organized under `assets/images`, `assets/fonts`, `assets/css`, and `assets/js`.
 
 ## Run locally
 
