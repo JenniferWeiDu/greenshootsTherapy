@@ -2073,23 +2073,37 @@
           
         }</style>
 
-    
-      
-  
-    
-      
-
-
-    
-  
-    
-      
-    
-  
-
-    
-
-    <div class="form-wrapper"><p>Please email Alexandra directly: <a class="sqs-button-element--primary" href="mailto:alexandra@greenshootstherapy.com">alexandra@greenshootstherapy.com</a></p></div>
+    <div class="form-wrapper">
+      <div class="form-inner-wrapper">
+        <form class="original-contact-form" action="#" method="post">
+          <div class="field-list">
+            <div class="field name required">
+              <div class="fields name">
+                <div class="field first-name">
+                  <label for="contact-first-name" class="title">First Name</label>
+                  <input id="contact-first-name" name="first-name" class="field-element field-control" type="text" required>
+                </div>
+                <div class="field last-name">
+                  <label for="contact-last-name" class="title">Last Name</label>
+                  <input id="contact-last-name" name="last-name" class="field-element field-control" type="text" required>
+                </div>
+              </div>
+            </div>
+            <div class="field email required">
+              <label for="contact-email" class="title">Email</label>
+              <input id="contact-email" name="email" class="field-element" type="email" required>
+            </div>
+            <div class="field textarea required">
+              <label for="contact-message" class="title">Message</label>
+              <textarea id="contact-message" name="message" class="field-element" required></textarea>
+            </div>
+          </div>
+          <div class="form-button-wrapper form-button-wrapper--align-left">
+            <input type="submit" value="SEND">
+          </div>
+        </form>
+      </div>
+    </div>
     <style>
       #block-6271270cb7fcd8d5db3b .form-wrapper {
         display: grid;

@@ -5580,7 +5580,7 @@
 
 </style><div class="fluid-engine fe-683d63ecd65854162de51db2"><div class="fe-block fe-block-9662de89b126e816006d"><div class="sqs-block website-component-block sqs-block-website-component sqs-block-html html-block" data-block-type="1337" data-definition-name="website.components.html" data-sqsp-block="text" data-website-component-id="9662de89b126e816006d" id="block-9662de89b126e816006d"><div class="sqs-block-content"><div class="sqs-text-block-container">
   
-  <div class="sqs-html-content" data-sqsp-text-block-content><h1 style="white-space:pre-wrap;">Contact Me</h1><p class="" style="white-space:pre-wrap;">Interested in working together? Email me directly and I will be in touch shortly. Thank you!</p></div>
+  <div class="sqs-html-content" data-sqsp-text-block-content><h1 style="white-space:pre-wrap;">Contact Me</h1><p class="" style="white-space:pre-wrap;">Interested in working together? Fill out some info and I will be in touch shortly. Thank you!</p></div>
 
 
   
@@ -5761,7 +5761,37 @@
 
     
 
-    <div class="form-wrapper"><p>Please email Alexandra directly: <a class="sqs-button-element--primary" href="mailto:alexandra@greenshootstherapy.com">alexandra@greenshootstherapy.com</a></p></div>
+    <div class="form-wrapper">
+      <div class="form-inner-wrapper">
+        <form class="original-contact-form" action="#" method="post">
+          <div class="field-list">
+            <div class="field name required">
+              <div class="fields name">
+                <div class="field first-name">
+                  <label for="home-first-name" class="title">First Name</label>
+                  <input id="home-first-name" name="first-name" class="field-element field-control" type="text" required>
+                </div>
+                <div class="field last-name">
+                  <label for="home-last-name" class="title">Last Name</label>
+                  <input id="home-last-name" name="last-name" class="field-element field-control" type="text" required>
+                </div>
+              </div>
+            </div>
+            <div class="field email required">
+              <label for="home-email" class="title">Email</label>
+              <input id="home-email" name="email" class="field-element" type="email" required>
+            </div>
+            <div class="field textarea required">
+              <label for="home-message" class="title">Message</label>
+              <textarea id="home-message" name="message" class="field-element" required></textarea>
+            </div>
+          </div>
+          <div class="form-button-wrapper form-button-wrapper--align-left">
+            <input type="submit" value="Send">
+          </div>
+        </form>
+      </div>
+    </div>
     <style>
       #block-a010d4482e8a6dd663e5 .form-wrapper {
         display: grid;
