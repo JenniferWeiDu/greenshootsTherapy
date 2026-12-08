@@ -1,5 +1,13 @@
-# Local website copy
+# Green Shoots Therapy
 
-This is a static snapshot downloaded from https://www.greenshootstherapy.com/.
+This is a static website prepared for GitHub Pages. Site pages and their images, fonts, styles, and scripts are served from this repository.
 
-Open `index.html` in a browser, or run `python -m http.server 8000` from this directory and visit http://localhost:8000/. The snapshot includes the pages listed in the published sitemap and static assets that were reachable during download. Forms, booking, embedded services, and other server-side or script-driven behavior may still require the live website.
+## Run locally
+
+Open `index.html` in a browser, or run `python -m http.server 8000` from this directory and visit <http://localhost:8000/>.
+
+## Publish with GitHub Pages
+
+The workflow in `.github/workflows/pages.yml` deploys the repository when changes are pushed to `main`. In the repository settings, set **Pages > Build and deployment > Source** to **GitHub Actions**.
+
+Contact links open the visitor's default email application. The static site does not store or send form submissions.
